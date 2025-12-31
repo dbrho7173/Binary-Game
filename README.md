@@ -17,8 +17,8 @@ Table of Contents
     6. Winning The Game
     7. To Restart The Game
     8. Using Sound Effects
--------------------------------------------------------------
-OVERVIEW=====================================================
+
+OVERVIEW =====================================================
 
 The Binary game (perma-death version) is designed to help players practice
 converting between binary and decimal numbers. The purpose of the game being
@@ -26,8 +26,7 @@ a perma-death version challenges the user to maintain a perfect streak and
 practice on having a high accuracy of correctness as the game presents more
 questions.
 
-—------------------------------------------------------------
-GAME DESCRIPTION=============================================
+GAME DESCRIPTION =============================================
 
 The Binary Game contains levels from 1 to 10, where each level presents a
 series of randomly generated problems (binary-to-decimal or decimal-to-binary)
@@ -40,8 +39,7 @@ KEY FEATURES:
     - Visual game board display
     - Restart option after the game ends
 
-—------------------------------------------------------------
-HOW TO PLAY==================================================
+HOW TO PLAY ==================================================
 
 In order to run this program, make sure you have downloaded the MARS RISC
 ASSEMBLER/SIMULATOR and have Java downloaded on your platform. You
@@ -54,7 +52,7 @@ The Files are:
     - sound_effects.asm
     - sysCalls.asm
 
-HOW TO USE MARS (MIPS OPTIONS)===============================
+HOW TO USE MARS (MIPS OPTIONS) ===============================
 
 When opening the MARS Mips Simulator, PRESS FILE tab at the top and CLICK
 OPEN, then select and open all the files that were listed above. For preference,
@@ -63,7 +61,7 @@ You should now see 6 files opened on your screen.
 To play the game, make sure you are on the main.asm file.
 Then at the top, next to FILE, CLICK RUN and then CLICK ASSEMBLE or F3.
 
-PLAYING THE GAME=============================================
+PLAYING THE GAME =============================================
 
 A Welcome screen will appear with ASCII art. The game will automatically start at
 Level 1. A problem board will appear, showing either:
@@ -102,8 +100,8 @@ Level 1. A problem board will appear, showing either:
         - In order to restart you must enter a character then press the
           enter key, otherwise, if you would like to quit then just press
          the enter key
-—------------------------------------------------------------
-GAME RULES===================================================
+
+GAME RULES ===================================================
 
 Perma-Death System
     - One mistake ends the game - there are no second changes during the
@@ -119,8 +117,8 @@ Invalid Input
         - Binary strings with fewer or more than 8 digits
         - Binary strings containing characters other than 0 and 1
         - Non-numeric input when a number is expected
-—------------------------------------------------------------
-LEVEL PROGRESSION============================================
+
+LEVEL PROGRESSION ============================================
 
 The game consists of 10 levels with increasing difficult:
 Level 1 = 1 problem
@@ -132,15 +130,15 @@ Level 10 = 10 problems
 After completing all the problems in the level:
     - A “Level Complete” Message appears
     - You automatically advance to the next level
-—-------------------------------------------------------------
-WINNING THE GAME==============================================
+
+WINNING THE GAME ==============================================
 
 If you complete all 10 levels:
     1. “CONGRATULATIONS!” message appears
     2. Victory sound plays (Mario-themed ascending melody)
     3. The program ends automatically
-—-------------------------------------------------------------
-TO RESTART THE GAME===========================================
+
+TO RESTART THE GAME ===========================================
 
 To Restart The Game:
     - Type any character (letter, number, symbol) and press ENTER
@@ -148,8 +146,8 @@ To Restart The Game:
 To Quit:
     - Just press ENTER without typing anything
     - The program terminates
-—-------------------------------------------------------------
-USING SOUND EFFECTS===========================================
+
+USING SOUND EFFECTS ===========================================
 
 The game features Mario-theme MIDI Sound Effects:
 COIN SOUND (Correct Answer)
